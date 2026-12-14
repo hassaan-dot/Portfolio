@@ -27,7 +27,7 @@ const Experience = () => {
       <div className="relative">
         <div className="absolute left-1/2 transform -translate-x-1/2 w-1 bg-white h-full z-0" />
 
-        {experiences.map((experience, index) => (
+        {[...experiences].reverse().map((experience, index) => (
           <div
             key={experience.id}
             className="relative mb-20 flex flex-col items-center sm:items-stretch sm:flex-row"
@@ -65,19 +65,6 @@ const Experience = () => {
                   {experience.desc}
                 </p>
 
-                <div className="mt-4">
-                  <h5 className="text-white font-medium mb-2">Skills:</h5>
-                  <ul className="flex flex-wrap">
-                    {experience.skills.map((skill, i) => (
-                      <li
-                        key={i}
-                        className="bg-[#8245ec] text-gray-100 px-3 py-1 text-xs rounded-lg mr-2 mb-2 border border-gray-400"
-                      >
-                        {skill}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
               </div>
             </div>
           </div>

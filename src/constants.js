@@ -134,7 +134,7 @@ export const experiences = [
     img: granjur,
     role: "Mobile Application Developer",
     company: "Granjur Technology",
-    date: "Aug 2024 - Jan 2025",
+    date: "07/08/2024 - 30/01/2025",
     desc: "Worked as a Mobile App Developer Intern (Front-End) at Granjur Technology, developing and maintaining front-end features for mobile applications. Designed responsive, user-friendly interfaces, converted UI/UX designs into functional app screens, and collaborated with back-end developers and designers. Participated in debugging, performance improvements, and delivering a smooth user experience.",
     skills: [
       "Mobile Development",
@@ -150,7 +150,7 @@ export const experiences = [
     company: "Freelancing",
     img: freelancer,
     role: "Full Stack Web Developer",
-    date: "Mar 2025 - Present",
+    date: "07/03/2025 - Present",
     desc: "Worked as a Freelance Full-Stack Web Developer on outsourced projects, designing, developing, and deploying complete web applications. Handled both front-end and back-end development, built responsive UIs, implemented server-side logic, integrated databases and APIs, and ensured performance, security, and scalability while collaborating with clients to deliver high-quality solutions on time.",
     skills: [
       "Full Stack Development",
@@ -167,7 +167,7 @@ export const experiences = [
     img: ikGroup,
     role: "Software Developer",
     company: "IK Group of companies",
-    date: "Jan 2026 - Present",
+    date: "19/01/2026 - Present",
     desc: "Responsible for developing and maintaining software applications, implementing new features, managing databases and integrations, troubleshooting technical issues, improving system performance, collaborating with team members, and ensuring smooth deployment and maintenance of applications.",
     skills: [
       "Software Development",

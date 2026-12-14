@@ -42,8 +42,8 @@ const About = () => {
           </p>
 
           <a
-            href="/Khawaja_Ahmed_Hassaan_Rasheed.pdf"
-            download="Khawaja_Ahmed_Hassaan_Rasheed.pdf"
+            href="/HassaanKhawaja_2026.pdf"
+            download="HassaanKhawaja_2026.pdf"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
             style={{
               background: "linear-gradient(90deg, #8245ec, #a855f7)",
