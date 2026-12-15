@@ -102,12 +102,16 @@ const Work = () => {
             </div>
 
             <div className="min-h-0 flex-1 overflow-y-auto px-4 py-4">
-              <div className="mb-4 flex w-full items-center justify-center rounded-xl bg-gray-800/50 p-2">
-                <img
-                  src={selectedProject.image}
-                  alt={selectedProject.title}
-                  className="max-h-[50vh] w-full object-contain rounded-xl"
-                />
+              <div className={`mb-4 grid gap-3 ${selectedProject.gallery ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-1"}`}>
+                {(selectedProject.gallery || [selectedProject.image]).map((image, index) => (
+                  <div key={image} className="flex min-h-40 items-center justify-center rounded-xl bg-gray-800/50 p-2">
+                    <img
+                      src={image}
+                      alt={`${selectedProject.title} screen ${index + 1}`}
+                      className="max-h-[50vh] w-full rounded-xl object-contain"
+                    />
+                  </div>
+                ))}
               </div>
 
               <p className="mb-4 text-sm text-gray-400 md:text-base">

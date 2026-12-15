@@ -63,6 +63,11 @@ import CmsPortal from "./assets/project_logo/CmsPortal.png";
 import GatherGram from "./assets/project_logo/GatherGram.png";
 import textToHandwritten from "./assets/project_logo/textToHandwritten.png";
 import racingApp from "./assets/project_logo/RacingApp.png";
+import schoolApp1 from "./assets/project_logo/1.webp";
+import schoolApp2 from "./assets/project_logo/2.webp";
+import schoolApp3 from "./assets/project_logo/3.webp";
+import schoolApp4 from "./assets/project_logo/4.webp";
+import schoolApp5 from "./assets/project_logo/5.webp";
 // import rideXpress from "./assets/project_logo/RideXpress.png";
 
 //Achievements Section Logo's
@@ -212,6 +217,15 @@ export const education = [
 ];
 
 export const projects = [
+  {
+    id: 0,
+    title: "SchoolCentralX",
+    description:
+      "A school communication app that brings together announcements, photo galleries, academic messaging, homework, and calendar events in one place.",
+    image: schoolApp1,
+    gallery: [schoolApp1, schoolApp2, schoolApp3, schoolApp4, schoolApp5],
+    tags: ["Mobile App", "School Communication", "UI/UX"],
+  },
   {
     id: 1,
     title: "ChatBot App - iGuide",
